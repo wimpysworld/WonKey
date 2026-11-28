@@ -1,14 +1,14 @@
 <!-- tailor:social-header:start -->
 <p align="center">
-  <a href="https://wonkey.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/hero-dark.svg"><img src="pages/social/hero-light.svg" alt="WonKey"></picture></a>
+  <a href="https://wonkey.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/hero-light.svg" alt="WonKey"></picture></a>
 </p>
 <!-- tailor:social-header:end -->
 
 <!-- tailor:social-links:start -->
 <p align="center">
-  <a href="https://bsky.app/profile/wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/link-bluesky-dark.svg"><img src="pages/social/link-bluesky-light.svg" alt="Bluesky"></picture></a>
-  <a href="https://wimpysworld.social/@martin"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/link-mastodon-dark.svg"><img src="pages/social/link-mastodon-light.svg" alt="Mastodon"></picture></a>
-  <a href="https://linkedin.com/in/martinwimpress"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/link-linkedin-dark.svg"><img src="pages/social/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://bsky.app/profile/wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-bluesky-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-bluesky-light.svg" alt="Bluesky"></picture></a>
+  <a href="https://wimpysworld.social/@martin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-mastodon-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-mastodon-light.svg" alt="Mastodon"></picture></a>
+  <a href="https://linkedin.com/in/martinwimpress"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
 </p>
 <!-- tailor:social-links:end -->
 
@@ -41,12 +41,12 @@ First-party signed package repositories are published for Linux through [wimpys.
 
 <!-- tailor:social-packages:start -->
 <p align="center">
-  <a href="https://apt.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/pkg-apt-dark.svg"><img src="pages/social/pkg-apt-light.svg" alt="Debian and Ubuntu"></picture></a>
-  <a href="https://rpm.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/pkg-rpm-dark.svg"><img src="pages/social/pkg-rpm-light.svg" alt="Fedora and openSUSE"></picture></a>
-  <a href="https://pkg.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/pkg-pkg-dark.svg"><img src="pages/social/pkg-pkg-light.svg" alt="Arch Linux"></picture></a>
+  <a href="https://apt.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-apt-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-apt-light.svg" alt="Debian and Ubuntu"></picture></a>
+  <a href="https://rpm.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-rpm-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-rpm-light.svg" alt="Fedora and openSUSE"></picture></a>
+  <a href="https://pkg.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-pkg-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-pkg-light.svg" alt="Arch Linux"></picture></a>
   <br>
-  <a href="https://apk.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/pkg-apk-dark.svg"><img src="pages/social/pkg-apk-light.svg" alt="Alpine Linux"></picture></a>
-  <a href="https://nix.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/pkg-nix-dark.svg"><img src="pages/social/pkg-nix-light.svg" alt="Nix and NixOS"></picture></a>
+  <a href="https://apk.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-apk-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-apk-light.svg" alt="Alpine Linux"></picture></a>
+  <a href="https://nix.wimpys.world/#wonkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-nix-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/pkg-nix-light.svg" alt="Nix and NixOS"></picture></a>
 </p>
 <!-- tailor:social-packages:end -->
 
@@ -75,7 +75,7 @@ sudo install -m 0755 ./bin/wonkey /usr/local/bin/wonkey
 
 <!-- tailor:social-sponsors:start -->
 <p align="center">
-  <a href="https://github.com/sponsors/flexiondotorg"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/sponsors-dark.svg"><img src="pages/social/sponsors-light.svg" alt="WonKey sponsors"></picture></a>
+  <a href="https://github.com/sponsors/flexiondotorg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/sponsors-light.svg" alt="WonKey sponsors"></picture></a>
 </p>
 <!-- tailor:social-sponsors:end -->
 
@@ -95,7 +95,7 @@ wonkey
 
 <!-- tailor:social-demo:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/demo-dark.svg"><img src="pages/social/demo-light.svg" alt="WonKey demo"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/demo-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/demo-light.svg" alt="WonKey demo"></picture>
 </p>
 <!-- tailor:social-demo:end -->
 
@@ -169,7 +169,7 @@ Read [Support](SUPPORT.md) for help and [Contributing](CONTRIBUTING.md) before s
 
 <!-- tailor:social-stars:start -->
 <p align="center">
-  <a href="https://github.com/wimpysworld/WonKey/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/stars-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/stars-light.svg" alt="WonKey star history"></picture></a>
+  <a href="https://github.com/wimpysworld/WonKey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/stars-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/stars-light.svg" alt="WonKey star history"></picture></a>
 </p>
 <!-- tailor:social-stars:end -->
 
@@ -181,6 +181,6 @@ Read [Support](SUPPORT.md) for help and [Contributing](CONTRIBUTING.md) before s
 
 <!-- tailor:social-footer:start -->
 <p align="center">
-  <a href="https://tailor.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="pages/social/footer-dark.svg"><img src="pages/social/footer-light.svg" alt="Fitted by Tailor"></picture></a>
+  <a href="https://tailor.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/wimpysworld/WonKey/social-assets/footer-light.svg" alt="Fitted by Tailor"></picture></a>
 </p>
 <!-- tailor:social-footer:end -->
