@@ -11,7 +11,7 @@ pkgs.buildGo126Module {
   pname = "wonkey";
   inherit version;
   src = self;
-  vendorHash = "sha256-4RUfprf1lP82akubVGSLvobWXTQBQvMtc0+fHlHAsuA=";
+  vendorHash = "sha256-1RqHan8VhYk57Qiqgo4AUIE0bR36TIjLsm/xb1mPsok=";
   subPackages = [ "cmd/wonkey" ];
   env.CGO_ENABLED = 0;
   ldflags = [
