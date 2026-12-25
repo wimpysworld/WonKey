@@ -399,8 +399,7 @@ func PrepareKeyboardWrite(control Control, slotIndex byte, layer int, bothDefaul
 	if layer < 1 || layer > 5 {
 		return WriteRequest{}, fmt.Errorf("SayoDevice supports layers 1..5 only")
 	}
-	count := len(strokes)
-	if count < 1 || count > 3 {
+	if len(strokes) < 1 || len(strokes) > 3 {
 		return WriteRequest{}, fmt.Errorf("SayoDevice keyboard binding requires 1..3 strokes")
 	}
 	for i, s := range strokes {
@@ -417,11 +416,11 @@ func PrepareKeyboardWrite(control Control, slotIndex byte, layer int, bothDefaul
 			return WriteRequest{}, fmt.Errorf("stroke %d requires usage 0x00 or 0x04..0x73", i+1)
 		}
 	}
-	if count == 3 && (strokes[1].Modifiers != 0 || strokes[2].Modifiers != 0) {
+	if len(strokes) == 3 && (strokes[1].Modifiers != 0 || strokes[2].Modifiers != 0) {
 		return WriteRequest{}, fmt.Errorf("SayoDevice 3-stroke binding does not support modifiers on strokes 2..3")
 	}
 	var payload [8]byte
-	switch count {
+	switch len(strokes) {
 	case 1:
 		payload = [8]byte{0x00, 0x00, 0x00, 0x00, byte(strokes[0].Modifiers & 255), byte(strokes[0].Usage & 255), 0x00, 0x00}
 	case 2:
